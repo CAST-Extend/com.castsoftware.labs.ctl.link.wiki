@@ -119,7 +119,7 @@ CTL objects in kb will be created.
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![zOS_control_to_cobol](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/zOS_Control_Parameter_to_Cobol.png)
+![zOS_control_to_cobol](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/Control%20Parameter%20to%20Cobol%20DB2%20Program.png)
 
 
 <a name="rules"></a>
