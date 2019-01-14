@@ -27,7 +27,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extension for creating Mainframe Control Parms/Cards and cobol db2 program.
+This is an extension for creating links between Mainframe Control Parms/Cards and cobol db2 program.
 Use it along with com.castsoftware.labs.ctl.discover.
 
 <a name="situation"></a>
