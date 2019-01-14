@@ -94,8 +94,7 @@ Simply right click the "combined group" schema and then select Manage Extensions
 Note:
 
 1. Use it along with com.castsoftware.labs.ctl.discover to create '.ctl' files.
-2. Select this extension for Control parameter folder.
-3. Create link between JCL Step and Control Parameter file and the Cobol DB2 Program.
+2. Select this extension UA for analyzing Control parameter folder.
 
 <a name="analysis"></a>
 ## Analysis processing
