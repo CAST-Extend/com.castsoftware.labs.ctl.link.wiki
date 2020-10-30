@@ -142,5 +142,5 @@ None
 * Initial version created by Cast labs Community.
 
 
-## Version 1.0.2 Release Notes
+## Version 1.0.1 Release Notes
 * Support of DSNMIN10.
