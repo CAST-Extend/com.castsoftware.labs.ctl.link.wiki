@@ -140,7 +140,8 @@ None
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast labs Community.
-
+support of RUN PROGRAM, RUN PROG commands.
 
 ## Version 1.0.1 Release Notes
-* Support of DSNMIN10.
+* Support of DSNMIN10 utility.
+Sample: DB2P,SYS1,DSNMIN10,,A,-,,IMBBTPL,IYM4318
