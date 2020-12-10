@@ -146,3 +146,6 @@ support of RUN PROGRAM, RUN PROG commands.
 ## Version 1.0.1 Release Notes
 * Support of DSNMIN10 utility.
 Sample: DB2P,SYS1,DSNMIN10,,A,-,,IMBBTPL,IYM4318
+
+## Version 1.0.2 Release Notes
+support of RUN PROGRAM, RUN PROG commands in JCL/PROC.
