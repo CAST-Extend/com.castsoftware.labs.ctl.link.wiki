@@ -120,6 +120,7 @@ CTL objects in kb will be created.
 ## Sample graphical view in Enlighten
 ![zOS_control_to_cobol](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/Control%20Parameter%20to%20Cobol%20DB2%20Program.png)
 ![zOS_control_to_cobol2](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/Link_between_JCLSTEP_and_DSNMIN10.png)
+![JCL_TO_COBOL](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCL%20To%20Cobol.jpg)
 
 <a name="rules"></a>
 ## List of quality rules
