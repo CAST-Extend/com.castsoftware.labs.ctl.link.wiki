@@ -121,6 +121,7 @@ CTL objects in kb will be created.
 ![zOS_control_to_cobol](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/Control%20Parameter%20to%20Cobol%20DB2%20Program.png)
 ![zOS_control_to_cobol2](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/Link_between_JCLSTEP_and_DSNMIN10.png)
 ![JCL_TO_COBOL](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCL%20To%20Cobol.jpg)
+![JCL_TO_COBOL2](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCL%20To%20Cobol%20Pattern2.png)
 
 <a name="rules"></a>
 ## List of quality rules
@@ -149,3 +150,5 @@ Sample: DB2P,SYS1,DSNMIN10,,A,-,,IMBBTPL,IYM4318
 
 ## Version 1.0.2 Release Notes
 support of RUN PROGRAM, RUN PROG commands in JCL/PROC.
+//ST04   EXEC PGM=IKJEFT1B,DYNAMNBR=20,COND=(0,NE),                             
+//         PARM='%RUNPROG DB0P PMKN0307 PLAN(ABPTAPIR) PARM(24)'  
