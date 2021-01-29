@@ -152,3 +152,6 @@ Sample: DB2P,SYS1,DSNMIN10,,A,-,,IMBBTPL,IYM4318
 support of RUN PROGRAM, RUN PROG commands in JCL/PROC.
 //ST04   EXEC PGM=IKJEFT1B,DYNAMNBR=20,COND=(0,NE),                             
 //         PARM='%RUNPROG DB0P PMKN0307 PLAN(ABPTAPIR) PARM(24)'  
+
+## Version 1.0.3 Release Notes
+Fixed a minor issue
