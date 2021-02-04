@@ -155,3 +155,6 @@ support of RUN PROGRAM, RUN PROG commands in JCL/PROC.
 
 ## Version 1.0.3 Release Notes
 Fixed a minor issue
+
+## Version 1.0.4 Release Notes
+Now extension will create links to JCL Dataset and the control card name irrespective of type of DD Card. Thus supports SYSIN, SYSTSIN, DSNMIN10 DDIT etc
