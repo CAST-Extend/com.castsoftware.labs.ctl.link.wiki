@@ -159,3 +159,6 @@ Fixed a minor issue
 
 ## Version 1.0.4 Release Notes
 Now extension will create links to JCL Dataset and the control card name irrespective of type of DD Card. Thus supports SYSIN, SYSTSIN, DSNMIN10 DDIT etc
+
+## Version 1.0.5 Release Notes
+Support DMBATCH utility found in JCL.
