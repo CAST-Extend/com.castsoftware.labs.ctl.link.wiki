@@ -110,12 +110,15 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
+## List of custom objects
+
 CTL objects in kb will be created.
+Unknown JCL Dataset Object Will be created while scanning DMBATCH utility and if JCL Dataset object is not found in KB.
 
 ## List of links between custom objects
 1. Access Link between JCL Step and CTL File.
 2. Call link between CTL File and the Cobol program.
-
+3. Access Link between JCL Step and JCL Dataset for DMBATCH Utility.
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 ![zOS_control_to_cobol](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/Control%20Parameter%20to%20Cobol%20DB2%20Program.png)
