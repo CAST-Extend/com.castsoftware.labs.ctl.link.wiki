@@ -173,3 +173,6 @@ Now extension will create links to JCL Dataset and the control card name irrespe
 Support DMBATCH utility found in JCL.
 
 Create Unknown JCL Dataset Object if dataset object is not available in kb.
+
+## Version 1.0.6 Release Notes
+Removed usage of is_table() method since it was buggy using in SDK for Unknown DB objects.
