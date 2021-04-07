@@ -126,6 +126,7 @@ Unknown JCL Dataset Object Will be created while scanning DMBATCH utility and if
 ![JCL_TO_COBOL](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCL%20To%20Cobol.jpg)
 ![JCL_TO_COBOL2](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCL%20To%20Cobol%20Pattern2.png)
 ![JCL_TO_CONTROL](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCLDataset_To_Control_Card.JPG)
+![JCL_TO_UnknownJCLDATASET](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCLtep_to_Unknown_JCLDATASET.JPG)
 
 <a name="rules"></a>
 ## List of quality rules
