@@ -176,4 +176,6 @@ Create Unknown JCL Dataset Object if dataset object is not available in kb.
 
 ## Version 1.0.6 Release Notes
 Support DMBATCH utility found in externalized control parm files.
+## Version 1.0.7 Release Notes
+Updated Pre processor script
 
