@@ -180,3 +180,5 @@ Support DMBATCH utility found in externalized control parm files.
 Updated Pre processor script
 ## Version 1.0.8 Release Notes
 Updated Pre processor script
+## Version 1.0.9 Release Notes
+Fixed a bug
