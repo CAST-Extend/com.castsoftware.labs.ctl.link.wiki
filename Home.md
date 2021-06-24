@@ -182,3 +182,5 @@ Updated Pre processor script
 Updated Pre processor script
 ## Version 1.0.9 Release Notes
 Fixed a bug
+## Version 1.0.10 Release Notes
+Create a new CTLPGM object and link it to JCL cobol program instead of ctl source file to cobol program. 
