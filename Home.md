@@ -190,3 +190,5 @@ Fixed a bug
 Fixed a bug
 ## Version 1.0.13 Release Notes
 Fixed for change in mainframe analyzer metamodel type 'CAST_JCL_ResolvedDataset'.
+## Version 1.0.14 Release Notes
+Introduced Cobol Unknown program when invoked from Control Card, which otherwise is not supported in mainframe analyzer.
