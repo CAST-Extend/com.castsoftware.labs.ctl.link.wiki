@@ -188,3 +188,5 @@ Create a new CTLPGM object and link it to JCL cobol program instead of ctl sourc
 Fixed a bug
 ## Version 1.0.12 Release Notes
 Fixed a bug
+## Version 1.0.13 Release Notes
+Fixed for change in mainframe analyzer metamodel type 'CAST_JCL_ResolvedDataset'.
