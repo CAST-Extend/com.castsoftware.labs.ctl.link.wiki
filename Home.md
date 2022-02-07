@@ -196,3 +196,5 @@ Introduced Cobol Unknown program when invoked from Control Card, which otherwise
 Support of VSAM Files in Control Parameter Files
 ## Version 1.0.16 Release Notes
 Enhanced Support of VSAM Files in Control Parameter Files
+## Version 1.0.17 Release Notes
+Reverted VSAM Support due to issue.
