@@ -205,3 +205,5 @@ Enhanced Support of VSAM Files in Control Parameter Files
 Reverted VSAM Support due to issue.
 ## Version 1.0.18 Release Notes
 Support NDM Commands executed via CDBATCH,DGADBATC,DMBATCH
+## Version 1.0.19 Release Notes
+fixed a bug
