@@ -207,3 +207,5 @@ Reverted VSAM Support due to issue.
 Support NDM Commands executed via CDBATCH,DGADBATC,DMBATCH
 ## Version 1.0.19 Release Notes
 fixed a bug
+## Version 1.0.20 Release Notes
+fixed a bug with NDM
