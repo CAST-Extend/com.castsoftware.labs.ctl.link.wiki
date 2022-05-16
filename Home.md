@@ -209,3 +209,5 @@ Support NDM Commands executed via CDBATCH,DGADBATC,DMBATCH
 fixed a bug
 ## Version 1.0.20 Release Notes
 fixed a bug with NDM
+## Version 1.0.21 Release Notes
+Optimised NDM processing
