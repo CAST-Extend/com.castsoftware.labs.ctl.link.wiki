@@ -211,3 +211,5 @@ fixed a bug
 fixed a bug with NDM
 ## Version 1.0.21 Release Notes
 Optimised NDM processing
+## Version 1.0.22 Release Notes
+Optimised regex
