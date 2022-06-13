@@ -213,3 +213,5 @@ fixed a bug with NDM
 Optimised NDM processing
 ## Version 1.0.22 Release Notes
 Optimised regex
+## Version 1.0.23 Release Notes
+fixed looping issue
