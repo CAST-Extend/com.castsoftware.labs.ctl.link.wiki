@@ -215,3 +215,5 @@ Optimised NDM processing
 Optimised regex
 ## Version 1.0.23 Release Notes
 fixed looping issue
+## Version 1.0.24 Release Notes
+fixed issue with variable resolution. 
