@@ -217,3 +217,5 @@ Optimised regex
 fixed looping issue
 ## Version 1.0.24 Release Notes
 fixed issue with variable resolution. 
+## Version 1.0.25 Release Notes
+Supports creating HFS unix file as Unknown JCL Dataset. 
