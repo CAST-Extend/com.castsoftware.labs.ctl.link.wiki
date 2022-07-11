@@ -219,3 +219,5 @@ fixed looping issue
 fixed issue with variable resolution. 
 ## Version 1.0.25 Release Notes
 Supports creating HFS unix file as Unknown JCL Dataset. 
+## Version 1.0.26 Release Notes
+Fixed a Bug
