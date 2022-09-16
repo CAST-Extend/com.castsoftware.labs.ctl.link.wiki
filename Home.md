@@ -221,3 +221,5 @@ fixed issue with variable resolution.
 Supports creating HFS unix file as Unknown JCL Dataset. 
 ## Version 1.0.26 Release Notes
 Fixed a Bug
+## Version 1.0.27 Release Notes
+optimised creating unknown cobol program object
