@@ -223,3 +223,6 @@ Supports creating HFS unix file as Unknown JCL Dataset.
 Fixed a Bug
 ## Version 1.0.27 Release Notes
 optimised creating unknown cobol program object
+
+## Version 1.0.28 Release Notes
+remove creation of .tmp files and added dependency to com.castsoftware.labs.cobol.swcopy.update
