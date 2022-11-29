@@ -96,7 +96,9 @@ Note:
 1. Use it along with com.castsoftware.labs.ctl.discover to create '.ctl' files.
 2. Select this extension UA for analyzing Control parameter folder.
 3. Add dependency between CTL AU to SQL AU.
-![zOS_control_to_cobol](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/CTL_TO_SQL.JPG)
+
+
+![zOS_control_to_cobol](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/CTL_TO_SQL_dependency.JPG)
 
 <a name="analysis"></a>
 ## Analysis processing
