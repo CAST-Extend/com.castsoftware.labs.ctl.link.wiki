@@ -226,3 +226,6 @@ optimised creating unknown cobol program object
 
 ## Version 1.0.28 Release Notes
 remove creation of .tmp files and added dependency to com.castsoftware.labs.cobol.swcopy.update
+
+## Version 1.0.29 Release Notes
+SQL Content in the CTL file is analyzed and appropriate links to DB objects are created. Add dependency from CTL AU to SQL AU.
