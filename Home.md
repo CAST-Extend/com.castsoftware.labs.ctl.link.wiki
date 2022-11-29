@@ -96,6 +96,7 @@ Note:
 1. Use it along with com.castsoftware.labs.ctl.discover to create '.ctl' files.
 2. Select this extension UA for analyzing Control parameter folder.
 3. Add dependency between CTL AU to SQL AU.
+![zOS_control_to_cobol](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/CTL_TO_SQL.JPG)
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -123,8 +124,6 @@ Unknown JCL Dataset Object Will be created while scanning DMBATCH utility and if
 2. Call link between CTL File and the Cobol program.
 3. Access Link between JCL Step and JCL Dataset for DMBATCH Utility.
 4. CTL Code object to DB Object
-
-
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
