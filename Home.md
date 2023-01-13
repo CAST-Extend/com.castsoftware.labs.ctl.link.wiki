@@ -233,3 +233,6 @@ remove creation of .tmp files and added dependency to com.castsoftware.labs.cobo
 
 ## Version 1.0.29 Release Notes
 SQL Content in the CTL file is analyzed and appropriate links to DB objects are created. Add dependency from CTL AU to SQL AU.
+
+## Version 1.0.30 Release Notes
+Source code will now be auto discovered in the console and AU is created.
