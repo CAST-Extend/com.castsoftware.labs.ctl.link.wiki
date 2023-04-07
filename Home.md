@@ -236,3 +236,6 @@ SQL Content in the CTL file is analyzed and appropriate links to DB objects are 
 
 ## Version 1.0.30 Release Notes
 Source code will now be auto discovered in the console and AU is created.
+## Version 1.0.31 Release Notes
+
+Updated DMT Discoverer.
