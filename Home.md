@@ -239,3 +239,17 @@ Source code will now be auto discovered in the console and AU is created.
 ## Version 1.0.31 Release Notes
 
 Updated DMT Discoverer.
+
+Changes needs to be done in console configuration files.
+
+Code-scanner-config.xml
+
+        <discoverer extensionId="com.castsoftware.labs.ctl.link" dmtId="ctlzosfilediscoverer"
+
+                    fileExtensions=".CTL;.ctl;.ndm;.NDM;" label="CTL"/>
+
+dependencies-matrix.xml
+
+<technology symbol="CTL" type="language">
+    <allow symbol="SQL"/>
+</technology>
