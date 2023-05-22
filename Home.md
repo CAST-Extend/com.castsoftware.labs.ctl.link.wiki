@@ -18,6 +18,7 @@ The extension is published under GNU LGPL v3 open source license
    - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
+   - [List of links with other objects](#linksother)
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
@@ -117,15 +118,22 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 ## List of custom objects
 |4200006|Unknown JCL Dataset|
 
-
 CTL objects in kb will be created.
 Unknown JCL Dataset Object Will be created while scanning DMBATCH utility and if JCL Dataset object is not found in KB.
 
 ## List of links between custom objects
-1. Access Link between JCL Step and CTL File.
-2. Call link between CTL File and the Cobol program.
-3. Access Link between JCL Step and JCL Dataset for DMBATCH Utility.
-4. CTL Code object to DB Object
+| link type       | Caller type     | Callee type     | Comment                                                         | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| accessLink      | JCL Step        | CTL File        |                                                                 |
+| callLink        | CTL File        | Cobol program   |                                                                 |
+| accessLink      | JCL Step        | JCL Dataset     | for DMBATCH Utility                                             |
+| xxxLink         | CTL Code ?      | <DB Object>     | DB Object can be a Table, a View, a Procedure, created by SQL Analyzer. |
+
+<a name="linksother"></a>
+# List of links with other  objects
+| link type       | Caller type     | Callee type     | Comment                                                         | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| callLink        | CTL File or CTL Code ?| FOCUS Procedure | for syntax "EXEC focusprocedure"                                |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
