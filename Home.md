@@ -253,3 +253,6 @@ dependencies-matrix.xml
 <technology symbol="CTL" type="language">
     <allow symbol="SQL"/>
 </technology>
+
+## Version 1.0.32 Release Notes
+created link from CTl to focus procedure for syntax "EXEC focusprocedure"
