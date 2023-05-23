@@ -130,7 +130,7 @@ Unknown JCL Dataset Object Will be created while scanning DMBATCH utility and if
 | xxxLink         | CTL Code ?      | <DB Object>     | DB Object can be a Table, a View, a Procedure, created by SQL Analyzer. |
 
 <a name="linksother"></a>
-# List of links with other  objects
+## List of links with other  objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | callLink        | CTL File or CTL Code ?| FOCUS Procedure | for syntax "EXEC focusprocedure"                                |
