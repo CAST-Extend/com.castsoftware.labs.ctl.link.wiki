@@ -133,7 +133,7 @@ Unknown JCL Dataset Object Will be created while scanning DMBATCH utility and if
 ## List of links with other  objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | CTL File or CTL Code ?| FOCUS Procedure | for syntax "EXEC focusprocedure"                                |
+| callLink        | CTL Code | FOCUS Procedure | for syntax "EXEC focusprocedure"                                |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
@@ -144,6 +144,8 @@ Unknown JCL Dataset Object Will be created while scanning DMBATCH utility and if
 ![JCL_TO_CONTROL](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCLDataset_To_Control_Card.JPG)
 ![JCL_TO_UnknownJCLDATASET](https://github.com/CAST-Extend/com.castsoftware.labs.ctl.link/blob/master/JCLtep_to_Unknown_JCLDATASET.JPG)
 ![CTL_TO_SQL](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/CTL_TO_SQL.JPG)
+![CTL_TO_FOCUS](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/Capture.JPG)
+
 
 ### NDM flows:
 ![NDMFlow1](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ctl.link/master/NDM_Flow3.JPG)
