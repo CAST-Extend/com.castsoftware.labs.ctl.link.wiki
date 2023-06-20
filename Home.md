@@ -31,8 +31,8 @@ The extension is published under GNU LGPL v3 open source license
 This is an extension for creating links between Mainframe Control Parms/Cards and cobol db2 program.
 Use it along with com.castsoftware.labs.ctl.discover.
 
-
 Code-scanner-config.xml 
+
 <discoverer extensionId="com.castsoftware.uc.asmzos" dmtId="asmzosfilediscoverer"
 fileExtensions=".asm;.ASM;.mlc;.MLC;.asmacro;.ASMACRO;" label="ASM zOS Files"/>
 <discoverer extensionId="com.castsoftware.labs.ctl.link" dmtId="ctlzosfilediscoverer"  
@@ -45,6 +45,7 @@ fileExtensions=".FEX;.MAS;.FOC;.fex;.mas;.foc;" label="focus zOS Files"/>
 fileExtensions=".ESY;.MAC;.esy;.mac;" label="ESY zOS Files"/>    
 <discoverer extensionId="com.castsoftware.labs.zos.basesas" dmtId="saszosfilediscoverer"
 fileExtensions=".sas;.SAS;" label="SAS zOS Files"/> 
+
 dependencies-matrix.xml 
 <technology symbol="Mainframe Control Parms" type="language">
     <allow symbol="SQL"/>
@@ -61,7 +62,6 @@ dependencies-matrix.xml
 <technology symbol="FOCUS Language" type="language">
     <allow symbol="SQL"/>
 </technology>
-
 <technology symbol="BaseSAS" type="language">
     <allow symbol="SQL"/>
 </technology>
