@@ -265,3 +265,7 @@ dependencies-matrix.xml
 
 ## Version 1.0.32 Release Notes
 created link from CTl to focus procedure for syntax "EXEC focusprocedure"
+
+
+## Version 1.0.33 Release Notes
+delete USELINK between CTLCODE and DB Object
