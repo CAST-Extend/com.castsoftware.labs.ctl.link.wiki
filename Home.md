@@ -272,3 +272,6 @@ delete USELINK between CTLCODE and DB Object
 
 ## Version 1.0.34 Release Notes
 fixed bug
+
+## Version 1.0.35 Release Notes
+fixed bug
