@@ -269,3 +269,6 @@ created link from CTl to focus procedure for syntax "EXEC focusprocedure"
 
 ## Version 1.0.33 Release Notes
 delete USELINK between CTLCODE and DB Object
+
+## Version 1.0.34 Release Notes
+fixed bug
