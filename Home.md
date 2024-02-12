@@ -278,3 +278,8 @@ fixed bug
 ## Version 1.0.36 Release Notes
 1. dependency to SQL AU is not required
 2. fixed issues with links
+
+
+## Version 1.0.39 Release Notes
+1. fixed encoding issue in preprocessor
+2. created analyzer script 
