@@ -283,3 +283,6 @@ fixed bug
 ## Version 1.0.39 Release Notes
 1. fixed encoding issue in preprocessor
 2. created analyzer script 
+
+## Version 1.0.40 Release Notes
+1. fixed issue with Null value in file
