@@ -285,4 +285,4 @@ fixed bug
 2. created analyzer script 
 
 ## Version 1.0.40 Release Notes
-1. fixed issue sqlquery property saving for Null character in file.
+1. fixed sqlquery property saving issue  for Null character in file.
