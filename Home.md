@@ -287,6 +287,8 @@ fixed bug
 ## Version 1.0.40 Release Notes
 1. fixed sqlquery property saving issue  for Null character in file.
 
-
 ## Version 1.0.41 Release Notes
 1. fixed sqlquery property saving issue.
+
+## Version 1.0.42 Release Notes
+fixed issue with missing preprocessing script
