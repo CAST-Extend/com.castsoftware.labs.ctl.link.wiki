@@ -296,3 +296,7 @@ fixed issue with missing preprocessing script
 
 ## Version 1.0.43 Release Notes
 Created useLink between CTLCODE and JCL Dataset object
+
+
+## Version 1.0.44 Release Notes
+added support to FTP commands and FTPREXX commands
