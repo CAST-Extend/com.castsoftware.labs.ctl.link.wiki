@@ -302,3 +302,7 @@ added support to FTP commands and FTPREXX commands
 
 ## Version 1.0.45 Release Notes
 added support cobol program to cobol program linking for SET ROUTINE TO ENTRY 
+
+
+## Version 1.0.46 Release Notes
+fixed issue in JCL Dataset regex.
