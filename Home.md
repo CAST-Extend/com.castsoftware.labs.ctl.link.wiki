@@ -307,6 +307,8 @@ added support cobol program to cobol program linking for SET ROUTINE TO ENTRY
 ## Version 1.0.46 Release Notes
 fixed issue in JCL Dataset regex.
 
-
 ## Version 1.0.47 Release Notes
 commented ctl to jcl dataset regex.
+
+## Version 1.0.48 Release Notes
+Added Linux Compatability
